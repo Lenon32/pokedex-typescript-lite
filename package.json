@@ -1,0 +1,16 @@
+{
+  "name": "pokedex-typescript-lite",
+  "version": "1.0.0",
+  "description": "Pokédex TypeScript Lite",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "npx tsc",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
